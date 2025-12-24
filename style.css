@@ -1,0 +1,134 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body { background: #ffffff; }
+
+/* ===== NAVBAR ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    align-items: center;
+    background: #eef6ff;
+}
+
+header .logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+header nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.btn-signup {
+    background: #00aaff;
+    color: #fff;
+    padding: 8px 18px;
+    border: 0;
+    border-radius: 20px;
+}
+
+/* ===== Belajar prog ===== */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px;
+    align-items: center;
+}
+
+.hero-text { max-width: 500px; }
+
+.hero-text h1 { 
+    font-size: 36px;
+    color: #3b0aff;
+}
+
+.btn-primary {
+    padding: 10px 20px;
+    border: 0;
+    background: #00aaff;
+    border-radius: 20px;
+    color: white;
+    margin-top: 12px;
+}
+
+.hero-img img {
+    width: 350px;
+}
+
+/* ===== ONLINE EDUC===== */
+.online-courses {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.courses-img img {
+     width: 350px;
+     max-width: 100%;
+     height: auto;
+}
+
+/* ===== TUTORS ===== */
+.tutors {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.tutor-list {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 25px;
+}
+
+.tutor img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+}
+
+.tutor .name {
+    margin-top: 8px;
+    font-size: 18px;
+}
+
+/* ===== PARTNERS ===== */
+.partners {
+    text-align: center;
+    padding: 70px 20px;
+    background: #f7f7f7;
+}
+
+.partner-logos img {
+    width: 90px;
+    margin: 0 20px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #e0e0e0;
+    padding: 30px 40px;
+    margin-top: 40px;
+}
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.copy {
+    text-align: center;
+    margin-top: 15px;
+}
